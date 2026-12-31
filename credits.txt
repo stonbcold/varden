@@ -312,3 +312,11 @@ Film NYX-01 Stratus
 Sol © IGN, BD ORTHO® Haute-Savoie 2025, via Géoplateforme. Licence Ouverte 2.0. Données consultées le 30 décembre 2026, assemblées, mises en perspective et réétalonnées.
 https://www.data.gouv.fr/datasets/bd-ortho-r
 Éclairage du jet : Alps Field, Andreas Mischok, Poly Haven, CC0. https://polyhaven.com/a/alps_field
+
+Film NYX-01 Traversée (Alpes)
+Sol et végétation © IGN, BD ORTHO® Haute-Savoie 2025, via Géoplateforme. Licence Ouverte 2.0. Assemblage, projection et colorimétrie adaptés.
+Relief adapté de Mapzen Terrain Tiles. Produced using Copernicus data and information funded by the European Union - EU-DEM layers. Données globales SRTM et GMTED2010 fournies par l’US Geological Survey, ETOPO1 par la NOAA. https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+Crêtes : Chanbora Chhun, Chamonix. https://unsplash.com/photos/48EH4kppBZI
+Nuages : Andrea Caramello, lac d’Anterne. https://unsplash.com/photos/0vxk9Xwd7tE
+Licence Unsplash : https://unsplash.com/license
+Lumière : Alps Field, Andreas Mischok, Poly Haven, CC0. https://polyhaven.com/a/alps_field

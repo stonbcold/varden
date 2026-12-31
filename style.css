@@ -108,7 +108,7 @@ html:has(.hero.here,.clip.under) :is(header,.burger:not(.close)){mix-blend-mode:
 .signal{width:7px;height:7px;display:inline-block;background:#f4f4f2;flex:none}
 .eyebrow{gap:11px;letter-spacing:.16em}
 /* Noirs relevés : la photo reste lisible même là où le rendu est noir */
-.grade{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;background:linear-gradient(180deg,#3d4b5b 0%,#3c444e 34%,#262527 56%,#161618 100%)}
+.grade{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;background:linear-gradient(180deg,#0f1318 0%,#0e1115 45%,#090a0b 100%)}
 .cut .grade{opacity:.6}
 
 /* Sections */
@@ -137,9 +137,10 @@ h2 .split-line{padding-bottom:.1em}
 .side .cut{clip-path:polygon(0 0,calc(100% - var(--c)) 0,100% var(--c),100% 100%,0 100%)}
 .cut img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 /* Film bord à bord : il sort des marges de la section et remplit l'écran. */
-.clip{position:relative;isolation:isolate;overflow:hidden;height:100svh;margin:clamp(50px,6.5vw,150px) calc(var(--pad)*-1) 0;background:#15100d}
-.clip .film:after{background:radial-gradient(34% 26% at 50% 50%,#0b0e1380,transparent),linear-gradient(180deg,#0b0e1399 0,transparent 22%)}
-.clip .headline{top:50%}.clip .headline.resting{top:17%}
+.clip{position:relative;isolation:isolate;overflow:hidden;height:100svh;margin:clamp(50px,6.5vw,150px) calc(var(--pad)*-1) 0;background:#26343b}
+.clip .film:after{background:linear-gradient(0deg,#0b0e13bf 0,#0b0e1373 20%,transparent 42%),linear-gradient(180deg,#0b0e1399 0,transparent 24%)}
+/* Le titre reste au centre, sous les jets, pour ne pas les couvrir. */
+.clip :is(.headline,.headline.resting){top:82%}
 .clip .toggle{z-index:1;width:44px;padding:0;justify-content:center;background:#0b0e13b3}
 .signature,.links a,.feature button{justify-content:space-between}
 .split{display:grid;grid-template-columns:1.25fr .85fr;gap:5vw;align-items:start}
@@ -247,7 +248,7 @@ figcaption{font-size:clamp(17px,1.25vw,25px);line-height:1.35;letter-spacing:-.0
   .sheet{grid-template-columns:1fr;gap:34px}.sheet dl>div{padding:0 18px 4px}
 }
 @media(max-width:900px){
-  .detail{aspect-ratio:1}.detail [data-view=delta]{object-position:24% center}
+  .detail{aspect-ratio:1}.detail [data-view=delta]{object-position:34% center}
 }
 @media(max-width:760px){
   :root{--pad:5vw}
@@ -264,7 +265,7 @@ figcaption{font-size:clamp(17px,1.25vw,25px);line-height:1.35;letter-spacing:-.0
   .sheet dl{grid-template-columns:1fr;gap:18px}.sheet dl>div{padding:0 0 0 14px}
   .intro,.split,.status,.call{grid-template-columns:1fr;gap:30px}
   h2{font-size:clamp(40px,11vw,58px)}
-  .clip{margin-top:44px}.clip .headline.resting{top:22%}
+  .clip{margin-top:44px}.clip :is(.headline,.headline.resting){top:78%}
   .detail{aspect-ratio:1.2}
   .split{gap:46px}.features{margin-top:28px}.feature p{padding-right:0}
   .feature dl{gap:0 8px}.feature dl>div{padding:0 0 4px 10px}
