@@ -307,3 +307,8 @@ SOFTWARE.
 
 gsap, @gsap/react
 Copyright GreenSock / Webflow. Standard "no charge" license: https://gsap.com/standard-license
+
+Film NYX-01 Stratus
+Sol © IGN, BD ORTHO® Haute-Savoie 2025, via Géoplateforme. Licence Ouverte 2.0. Données consultées le 30 décembre 2026, assemblées, mises en perspective et réétalonnées.
+https://www.data.gouv.fr/datasets/bd-ortho-r
+Éclairage du jet : Alps Field, Andreas Mischok, Poly Haven, CC0. https://polyhaven.com/a/alps_field
